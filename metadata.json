@@ -1,0 +1,6 @@
+{
+  "name": "InboxPulse — Inbox & Spam Placement Checker",
+  "description": "Real-time multi-account inbox placement checker to monitor incoming emails across Gmail, Yahoo, Zoho, Yandex, and AOL with sender, timestamp, subject, and Inbox vs Spam status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
